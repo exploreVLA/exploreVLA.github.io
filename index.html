@@ -101,7 +101,7 @@ for (const [key, url] of Object.entries(projectLinks)) {
   link.href = url;
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
-  link.textContent = key === 'arxiv' ? 'arXiv' : 'GitHub';
+  link.textContent = key === 'arxiv' ? 'Paper' : 'Code';
   placeholder.replaceWith(link);
 }
 
